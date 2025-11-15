@@ -1,0 +1,104 @@
+Proyecto: Automatización de Pruebas con Playwright
+
+Este repositorio contiene la automatización de casos de prueba para la plataforma Buggy Cars.
+El proyecto está organizado por módulos y cada prueba se ejecuta utilizando Playwright en diferentes navegadores.
+
+Dentro de la carpeta /docs se encuentran los documentos solicitados en la tarea:
+
+La tabla de casos de prueba (plantilla en Excel).
+
+El reporte de errores (documento Word).
+
+Cualquier evidencia adicional requerida por el instructor.
+
+Estructura del Proyecto
+
+tests/modulo1
+
+prueba1registrodeusuarios.spec.ts
+
+prueba2registroycompruebaqueusuarioexista.spec.ts
+
+prueba3hablitarelbotonderegistrocuandoestelleno.spec.ts
+
+prueba4contrasenasdiferentes.spec.ts
+
+prueba5ingresarconnumerosenloscampos.spec.ts
+
+prueba6contrasenasinvalidascortas.spec.ts
+
+tests/modulo2
+
+prueba1actualizacionbasicasololetras.spec.ts
+
+prueba2actualizacionconcaracteres.spec.ts
+
+prueba3pruebadegenero.spec.ts
+
+prueba4colocarletrasenedad.spec.ts
+
+prueba5longitudquetieneadress.spec.ts
+
+tests/modulo3
+
+prueba1colocarcomentariocarro.spec.ts
+
+prueba2volveravotarelmismoauto.spec.ts
+
+prueba3verelincrementodeloscomentarios.spec.ts
+
+prueba4comentariolargohastaexcedaellimite.spec.ts
+
+prueba5limitedelapaginahaciaatras.spec.ts
+
+prueba6autorsinnombre.spec.ts
+
+prueba7comentariosinestarlogiados.spec.ts
+
+prueba8darleclicenlaimagen.spec.ts
+
+prueba9limitedelapaginadeloscarros.spec.ts
+
+docs/
+
+Tabla de casos de prueba (Excel).
+
+Reporte de errores (Word).
+
+Evidencias.
+
+Ejecución de Tests
+
+Para ejecutar todos los tests:
+
+npm run test
+
+Ejecución de pruebas individuales
+Módulo 1 – Registro de Usuarios
+
+npx playwright test tests/modulo1/prueba1registrodeusuarios.spec.ts --project=chromium --headed
+npx playwright test tests/modulo1/prueba2registroycompruebaqueusuarioexista.spec.ts --project=chromium --headed
+npx playwright test tests/modulo1/prueba3hablitarelbotonderegistrocuandoestelleno.spec.ts --project=chromium --headed
+npx playwright test tests/modulo1/prueba4contrasenasdiferentes.spec.ts --project=chromium --headed
+npx playwright test tests/modulo1/prueba5ingresarconnumerosenloscampos.spec.ts --project=chromium --headed
+npx playwright test tests/modulo1/prueba6contrasenasinvalidascortas.spec.ts --project=chromium --headed
+
+Módulo 2 – Actualización de Perfil
+
+npx playwright test tests/modulo2/prueba1actualizacionbasicasololetras.spec.ts --project=chromium --headed
+npx playwright test tests/modulo2/prueba2actualizacionconcaracteres.spec.ts --project=chromium --headed
+npx playwright test tests/modulo2/prueba3pruebadegenero.spec.ts --project=chromium --headed
+npx playwright test tests/modulo2/prueba4colocarletrasenedad.spec.ts --project=chromium --headed
+npx playwright test tests/modulo2/prueba5longitudquetieneadress.spec.ts --project=chromium --headed
+
+Módulo 3 – Comentarios y Votación
+
+npx playwright test tests/modulo3/prueba1colocarcomentariocarro.spec.ts --project=chromium --headed
+npx playwright test tests/modulo3/prueba2volveravotarelmismoauto.spec.ts --project=chromium --headed
+npx playwright test tests/modulo3/prueba3verelincrementodeloscomentarios.spec.ts --project=chromium --headed
+npx playwright test tests/modulo3/prueba4comentariolargohastaexcedaellimite.spec.ts --project=chromium --headed
+npx playwright test tests/modulo3/prueba5limitedelapaginahaciaatras.spec.ts --project=chromium --headed
+npx playwright test tests/modulo3/prueba6autorsinnombre.spec.ts --project=chromium --headed
+npx playwright test tests/modulo3/prueba7comentariosinestarlogiados.spec.ts --project=chromium --headed
+npx playwright test tests/modulo3/prueba8darleclicenlaimagen.spec.ts --project=chromium --headed
+npx playwright test tests/modulo3/prueba9limitedelapaginadeloscarros.spec.ts --project=chromium --headed
